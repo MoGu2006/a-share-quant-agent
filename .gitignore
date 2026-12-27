@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local environment
+.env
+.env.*
+*.key
+*.pem
+
+# Personal runtime outputs & private ledgers (NEVER commit real positions or logs)
+latest_brief.md
+latest_prediction_input.json
+verified_quotes.json
+predictions_data.json
+预测记录.md
+持仓账本.md
+个人背景.md
+月度日历.md
+待办备忘.md
+*.local.md
+*.local.json
+*.log
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
